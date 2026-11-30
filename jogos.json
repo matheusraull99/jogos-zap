@@ -4,285 +4,379 @@
   "nome": "ZAP Ladrões de TV 📺",
   "place": 92767563240303,
   "desc": "Roube as TVs dos outros, fuja e guarde na sua base!",
-  "destaque": true
+  "destaque": true,
+  "universe": 10776688603,
+  "idade": "16+"
  },
  {
   "slug": "lanche",
   "nome": "ZAP Lanche dos Bichos 🍪",
   "place": 105285988614750,
   "desc": "Jogue lanches nos bichos famintos e fique rico!",
-  "destaque": true
+  "destaque": true,
+  "universe": 10777254244,
+  "idade": "16+"
  },
  {
   "slug": "pesca",
   "nome": "ZAP Pesca dos Bichos 🎣",
   "place": 111598579883867,
   "desc": "Lance a vara e pesque bichos raros no píer!",
-  "destaque": true
+  "destaque": true,
+  "universe": 10776723682,
+  "idade": "16+"
  },
  {
   "slug": "pets",
   "nome": "ZAP PETS 📺 Tycoon",
   "place": 119524001978970,
   "desc": "Ligue TVs mágicas e colecione bichinhos. Todos os jogos dão presente aqui!",
-  "destaque": true
+  "destaque": true,
+  "universe": 10776630312,
+  "idade": "16+"
  },
  {
   "slug": "city",
   "nome": "ZAP City 🚓 Polícia e Ladrão",
   "place": 83373265919326,
-  "desc": "Escolha seu lado: roube o banco ou prenda os ladrões."
+  "desc": "Escolha seu lado: roube o banco ou prenda os ladrões.",
+  "universe": 10776814483,
+  "idade": "16+"
  },
  {
   "slug": "chute",
   "nome": "ZAP Chute na Caixa 📦",
   "place": 88362796408611,
-  "desc": "Chute caixas-surpresa e ganhe moedas e bichos."
+  "desc": "Chute caixas-surpresa e ganhe moedas e bichos.",
+  "universe": 10777256626,
+  "idade": "16+"
  },
  {
   "slug": "limonada",
   "nome": "ZAP Limonada dos Bichos 🍋",
   "place": 130933222015067,
-  "desc": "Colha limões, faça limonada e monte sua barraquinha."
+  "desc": "Colha limões, faça limonada e monte sua barraquinha.",
+  "universe": 10777256090,
+  "idade": "16+"
  },
  {
   "slug": "corrida",
   "nome": "ZAP Corrida Obby",
   "place": 133820166234499,
-  "desc": "12 fases no céu: corra, pule e voe até o fim."
+  "desc": "12 fases no céu: corra, pule e voe até o fim.",
+  "universe": 10777254811,
+  "idade": "16+"
  },
  {
   "slug": "horta",
   "nome": "ZAP Horta dos Bichos 🥕",
   "place": 109527056287580,
-  "desc": "Plante, regue e colha na sua horta."
+  "desc": "Plante, regue e colha na sua horta.",
+  "universe": 10777319965,
+  "idade": "16+"
  },
  {
   "slug": "cuida",
   "nome": "ZAP Cuida do Bicho 🐾",
   "place": 105674589155674,
-  "desc": "Adote um bichinho e cuide dele: comida, sono e carinho."
+  "desc": "Adote um bichinho e cuide dele: comida, sono e carinho.",
+  "universe": 10777320237,
+  "idade": "16+"
  },
  {
   "slug": "torre",
   "nome": "ZAP Torre dos Bichos",
   "place": 132413220081268,
-  "desc": "Suba 10 andares de obstáculos até o topo."
+  "desc": "Suba 10 andares de obstáculos até o topo.",
+  "universe": 10777320573,
+  "idade": "16+"
  },
  {
   "slug": "vila",
   "nome": "ZAP Vila dos Bichos 🏡",
   "place": 92431177332839,
-  "desc": "Escolha sua casa e decore com móveis."
+  "desc": "Escolha sua casa e decore com móveis.",
+  "universe": 10777320790,
+  "idade": "16+"
  },
  {
   "slug": "encontre",
   "nome": "ZAP Encontre os Bichos",
   "place": 115729953674744,
-  "desc": "Ache os 40 bichos escondidos pela ilha."
+  "desc": "Ache os 40 bichos escondidos pela ilha.",
+  "universe": 10777351196,
+  "idade": "16+"
  },
  {
   "slug": "arcoiris",
   "nome": "ZAP Obby Arco-íris",
   "place": 95292853659410,
-  "desc": "Obby fácil e colorido: 20 fases curtinhas com pulinhos e pontes."
+  "desc": "Obby fácil e colorido: 20 fases curtinhas com pulinhos e pontes.",
+  "universe": 10777351689,
+  "idade": "16+"
  },
  {
   "slug": "parquinho",
   "nome": "ZAP Parquinho dos Bichos",
   "place": 103919787684137,
-  "desc": "Escorregadores, camas elásticas e brincadeiras com os bichos."
+  "desc": "Escorregadores, camas elásticas e brincadeiras com os bichos.",
+  "universe": 10777352277,
+  "idade": "16+"
  },
  {
   "slug": "futebol",
   "nome": "ZAP Futebol dos Bichos",
   "place": 121253872235848,
-  "desc": "Escolha o time Azul ou Vermelho e faça gol no estádio dos bichos."
+  "desc": "Escolha o time Azul ou Vermelho e faça gol no estádio dos bichos.",
+  "universe": 10777366462,
+  "idade": "16+"
  },
  {
   "slug": "cozinha",
   "nome": "ZAP Cozinha dos Bichos",
   "place": 132696955182108,
-  "desc": "Cozinhe os pedidos dos bichos no restaurante ZAP."
+  "desc": "Cozinhe os pedidos dos bichos no restaurante ZAP.",
+  "universe": 10777367415,
+  "idade": "16+"
  },
  {
   "slug": "tsunami",
   "nome": "ZAP Fuja do Tsunami",
   "place": 95035826409142,
-  "desc": "Pegue bichos na praia e fuja antes que o tsunami chegue."
+  "desc": "Pegue bichos na praia e fuja antes que o tsunami chegue.",
+  "universe": 10777453891,
+  "idade": "16+"
  },
  {
   "slug": "sorteio",
   "nome": "ZAP Bichos Raros",
   "place": 120126031840019,
-  "desc": "Role e descubra bichos raros em 7 raridades."
+  "desc": "Role e descubra bichos raros em 7 raridades.",
+  "universe": 10777454421,
+  "idade": "16+"
  },
  {
   "slug": "ragdoll",
   "nome": "ZAP Bicho Ragdoll",
   "place": 82183252543508,
-  "desc": "Saia do canhão e voe como boneco de pano pelo campo."
+  "desc": "Saia do canhão e voe como boneco de pano pelo campo.",
+  "universe": 10777455324,
+  "idade": "16+"
  },
  {
   "slug": "evolucao",
   "nome": "ZAP Evolução dos Bichos",
   "place": 131442542383127,
-  "desc": "Coma frutinhas e evolua do Ovinho ao Dragão de Lava."
+  "desc": "Coma frutinhas e evolua do Ovinho ao Dragão de Lava.",
+  "universe": 10777609911,
+  "idade": "16+"
  },
  {
   "slug": "aspirador",
   "nome": "ZAP Aspirador de Bolinhas",
   "place": 110804257453569,
-  "desc": "Aspire as bolinhas coloridas e venda na reciclagem."
+  "desc": "Aspire as bolinhas coloridas e venda na reciclagem.",
+  "universe": 10777613367,
+  "idade": "16+"
  },
  {
   "slug": "defesa",
   "nome": "ZAP Defesa dos Bichos",
   "place": 133378841066177,
-  "desc": "Coloque bichos nos tablados e proteja o castelo das gosmas."
+  "desc": "Coloque bichos nos tablados e proteja o castelo das gosmas.",
+  "universe": 10777643992,
+  "idade": "16+"
  },
  {
   "slug": "escavacao",
   "nome": "ZAP Escavação dos Bichos",
   "place": 128043942300272,
-  "desc": "Cave a mina com a picareta: quanto mais fundo, mais valioso."
+  "desc": "Cave a mina com a picareta: quanto mais fundo, mais valioso.",
+  "universe": 10777647763,
+  "idade": "16+"
  },
  {
   "slug": "velocidade",
   "nome": "ZAP Velocidade dos Bichos",
   "place": 129004266522063,
-  "desc": "Ganhe +1 de velocidade por segundo e corra pela pista."
+  "desc": "Ganhe +1 de velocidade por segundo e corra pela pista.",
+  "universe": 10777721293,
+  "idade": "16+"
  },
  {
   "slug": "lava",
   "nome": "ZAP Chão é Lava",
   "place": 124184084104867,
-  "desc": "A lava sobe sem parar: pule nas plataformas e suba!"
+  "desc": "A lava sobe sem parar: pule nas plataformas e suba!",
+  "universe": 10777725175,
+  "idade": "16+"
  },
  {
   "slug": "desastres",
   "nome": "ZAP Desastres dos Bichos",
   "place": 83069741682974,
-  "desc": "Sobreviva a um desastre diferente a cada rodada."
+  "desc": "Sobreviva a um desastre diferente a cada rodada.",
+  "universe": 10777729295,
+  "idade": "16+"
  },
  {
   "slug": "labirinto",
   "nome": "ZAP Labirinto dos Bichos",
   "place": 118548663767377,
-  "desc": "Entre nos labirintos e encontre os bichos perdidos."
+  "desc": "Entre nos labirintos e encontre os bichos perdidos.",
+  "universe": 10777737035,
+  "idade": "16+"
  },
  {
   "slug": "pulo",
   "nome": "ZAP Pulo dos Bichos",
   "place": 122649625787482,
-  "desc": "Ganhe +1 de pulo por segundo e suba a torre gigante."
+  "desc": "Ganhe +1 de pulo por segundo e suba a torre gigante.",
+  "universe": 10777778219,
+  "idade": "16+"
  },
  {
   "slug": "forca",
   "nome": "ZAP Força dos Bichos",
   "place": 81333727342554,
-  "desc": "Treine, fique forte e quebre muros de caixas fofas."
+  "desc": "Treine, fique forte e quebre muros de caixas fofas.",
+  "universe": 10777778647,
+  "idade": "16+"
  },
  {
   "slug": "fazendatycoon",
   "nome": "ZAP Fazenda Magnata",
   "place": 125354627539534,
-  "desc": "Monte sua fazenda: ovos, leite e cenouras viram moedas."
+  "desc": "Monte sua fazenda: ovos, leite e cenouras viram moedas.",
+  "universe": 10777779121,
+  "idade": "16+"
  },
  {
   "slug": "obby100",
   "nome": "ZAP Obby 100 Fases",
   "place": 123144779045357,
-  "desc": "100 fases de obby com os bichos ZAP e progresso salvo."
+  "desc": "100 fases de obby com os bichos ZAP e progresso salvo.",
+  "universe": 10777733180,
+  "idade": "16+"
  },
  {
   "slug": "pintar",
   "nome": "ZAP Pintando o Mundo",
   "place": 112726641028020,
-  "desc": "Pinte a vila cinza dos bichos e ganhe bichos novos."
+  "desc": "Pinte a vila cinza dos bichos e ganhe bichos novos.",
+  "universe": 10777779612,
+  "idade": "16+"
  },
  {
   "slug": "memoria",
   "nome": "ZAP Memória dos Bichos",
   "place": 130599357520462,
-  "desc": "Jogo da memória gigante com os bichos ZAP e o Simon."
+  "desc": "Jogo da memória gigante com os bichos ZAP e o Simon.",
+  "universe": 10777780005,
+  "idade": "16+"
  },
  {
   "slug": "chocadeira",
   "nome": "ZAP Chocadeira dos Bichos",
   "place": 115814491714026,
-  "desc": "Junte moedinhas e choque ovos cheios de bichos ZAP."
+  "desc": "Junte moedinhas e choque ovos cheios de bichos ZAP.",
+  "universe": 10777780525,
+  "idade": "16+"
  },
  {
   "slug": "noite",
   "nome": "ZAP Sobrevivência da Noite",
   "place": 102534807894432,
-  "desc": "Mantenha a fogueira acesa e sobreviva às noites."
+  "desc": "Mantenha a fogueira acesa e sobreviva às noites.",
+  "universe": 10777781472,
+  "idade": "16+"
  },
  {
   "slug": "fuja",
   "nome": "ZAP Fuja do Bicho Gigante",
   "place": 127260903684728,
-  "desc": "Corra do bicho gigante e fofo que quer te abraçar!"
+  "desc": "Corra do bicho gigante e fofo que quer te abraçar!",
+  "universe": 10777782312,
+  "idade": "16+"
  },
  {
   "slug": "piano",
   "nome": "ZAP Piano dos Bichos",
   "place": 102740822876643,
-  "desc": "Pise nas teclas do piano gigante e toque com os bichos."
+  "desc": "Pise nas teclas do piano gigante e toque com os bichos.",
+  "universe": 10777782734,
+  "idade": "16+"
  },
  {
   "slug": "trampolim",
   "nome": "ZAP Trampolim Gigante",
   "place": 102836036548279,
-  "desc": "Pule nos trampolins e voe até as ilhas flutuantes."
+  "desc": "Pule nos trampolins e voe até as ilhas flutuantes.",
+  "universe": 10777783445,
+  "idade": "16+"
  },
  {
   "slug": "plataformas",
   "nome": "ZAP Plataformas que Caem",
   "place": 72179051111830,
-  "desc": "Corra nas placas que caem e seja o último em pé."
+  "desc": "Corra nas placas que caem e seja o último em pé.",
+  "universe": 10777789832,
+  "idade": "16+"
  },
  {
   "slug": "balao",
   "nome": "ZAP Balão Voador",
   "place": 109641842140000,
-  "desc": "Suba no balão de ar quente até as nuvens e a Lua."
+  "desc": "Suba no balão de ar quente até as nuvens e a Lua.",
+  "universe": 10777790438,
+  "idade": "16+"
  },
  {
   "slug": "lenhador",
   "nome": "ZAP Lenhador dos Bichos",
   "place": 137067930782814,
-  "desc": "Corte árvores com machado de pelúcia e venda as toras."
+  "desc": "Corte árvores com machado de pelúcia e venda as toras.",
+  "universe": 10777790814,
+  "idade": "16+"
  },
  {
   "slug": "estrelas",
   "nome": "ZAP Pega Estrelas",
   "place": 84339086827083,
-  "desc": "Explore 6 mundos dos bichos e ache todas as estrelas escondidas."
+  "desc": "Explore 6 mundos dos bichos e ache todas as estrelas escondidas.",
+  "universe": 10777791234,
+  "idade": "16+"
  },
  {
   "slug": "quebracabeca",
   "nome": "ZAP Quebra-Cabeça dos Bichos",
   "place": 76002320225573,
-  "desc": "12 salas de enigmas: empurre caixas, cores e canos."
+  "desc": "12 salas de enigmas: empurre caixas, cores e canos.",
+  "universe": 10777791830,
+  "idade": "16+"
  },
  {
   "slug": "tesouro",
   "nome": "ZAP Caça ao Tesouro",
   "place": 130426183832833,
-  "desc": "Use o detector e cave tesouros enterrados com os bichos."
+  "desc": "Use o detector e cave tesouros enterrados com os bichos.",
+  "universe": 10777794627,
+  "idade": "16+"
  },
  {
   "slug": "zoo",
   "nome": "ZAP Zoológico Magnata",
   "place": 95124258552366,
-  "desc": "Construa o zoológico dos bichos e receba visitantes."
+  "desc": "Construa o zoológico dos bichos e receba visitantes.",
+  "universe": 10777794961,
+  "idade": "16+"
  },
  {
   "slug": "restaurante",
   "nome": "ZAP Restaurante Magnata",
   "place": 87876180688905,
-  "desc": "Abra seu restaurante e sirva os pedidos dos clientes."
+  "desc": "Abra seu restaurante e sirva os pedidos dos clientes.",
+  "universe": 10777795347,
+  "idade": "16+"
  }
 ]

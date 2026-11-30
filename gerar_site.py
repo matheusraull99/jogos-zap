@@ -7,6 +7,7 @@ rode `python gerar_site.py` e faça commit + push (GitHub Pages publica sozinho)
 import html
 import json
 import os
+import urllib.request
 
 from PIL import Image
 
@@ -15,7 +16,34 @@ HOME = os.path.expanduser("~")
 ICONES = os.path.join(BASE, "icones")
 os.makedirs(ICONES, exist_ok=True)
 
-jogos = json.load(open(os.path.join(BASE, "jogos.json"), encoding="utf-8"))
+ARQ = os.path.join(BASE, "jogos.json")
+jogos = json.load(open(ARQ, encoding="utf-8"))
+
+
+def pedir(url, dados=None):
+    req = urllib.request.Request(url, data=json.dumps(dados).encode() if dados else None,
+                                 headers={"content-type": "application/json", "Accept-Language": "pt-BR"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return json.load(r)
+
+
+def idade_atual(j):
+    """Idade mínima que o próprio Roblox mostra na página do jogo (ex.: "16+"). Se a consulta falhar,
+    mantém a última que deu certo (fica salva em jogos.json)."""
+    try:
+        if not j.get("universe"):
+            j["universe"] = pedir(f"https://apis.roblox.com/universes/v1/places/{j['place']}/universe")["universeId"]
+        r = pedir("https://apis.roblox.com/experience-guidelines-api/experience-guidelines/get-age-recommendation",
+                  {"universeId": str(j["universe"])})
+        j["idade"] = r["ageRecommendationDetails"]["summary"]["ageRecommendation"]["minimumAgeDisplay"]
+    except Exception as e:
+        print("idade não atualizada:", j["slug"], e)
+
+
+for j in jogos:
+    idade_atual(j)
+json.dump([{k: v for k, v in j.items() if k != "tem_icone"} for j in jogos],
+          open(ARQ, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 for j in jogos:
     origem = os.path.join(HOME, f"zap-{j['slug']}-roblox", "arte", "icone_jogo.png")
@@ -31,6 +59,7 @@ def cartao(j):
            if j["tem_icone"] else '<div class="sem">🎮</div>')
     return (f'<a class="jogo" href="{url}" target="_blank" rel="noopener">{img}'
             f'<div class="txt"><b>{html.escape(j["nome"])}</b><span>{html.escape(j["desc"])}</span></div>'
+            + (f'<span class="idade" title="Idade mínima no Roblox">{html.escape(j["idade"])}</span>' if j.get("idade") else "") +
             f'<span class="jogar">Jogar</span></a>')
 
 
@@ -63,6 +92,8 @@ h2 {{ font-size:14px; letter-spacing:.08em; text-transform:uppercase; color:var(
 .txt {{ flex:1; min-width:0; }}
 .txt b {{ display:block; font-size:16px; }}
 .txt span {{ display:block; color:var(--sub); font-size:13px; margin-top:3px; }}
+.idade {{ flex:none; border:2px solid var(--amarelo); color:var(--amarelo); font-weight:800; font-size:13px;
+  padding:5px 8px; border-radius:10px; }}
 .jogar {{ flex:none; background:var(--rosa); color:#fff; font-weight:800; font-size:14px; padding:9px 14px; border-radius:999px; }}
 footer {{ margin-top:26px; text-align:center; color:var(--sub); font-size:13px; }}
 footer a {{ color:var(--ciano); }}
@@ -71,7 +102,8 @@ footer a {{ color:var(--ciano); }}
 <body>
 <main>
 <h1>🎮 Jogos ZAP no Roblox</h1>
-<p class="sub">{len(jogos)} jogos com os bichos ZAP • toque para jogar</p>
+<p class="sub">{len(jogos)} jogos com os bichos ZAP • toque para jogar<br>
+<small>O selo amarelo é a idade mínima que o Roblox permite em cada jogo.</small></p>
 <h2>🔥 Em alta</h2>
 {''.join(cartao(j) for j in destaques)}
 <h2>Todos os jogos</h2>
