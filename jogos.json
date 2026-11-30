@@ -254,5 +254,35 @@
   "nome": "ZAP Lenhador dos Bichos",
   "place": 137067930782814,
   "desc": "Corte árvores com machado de pelúcia e venda as toras."
+ },
+ {
+  "slug": "estrelas",
+  "nome": "ZAP Pega Estrelas",
+  "place": 84339086827083,
+  "desc": "Explore 6 mundos dos bichos e ache todas as estrelas escondidas."
+ },
+ {
+  "slug": "quebracabeca",
+  "nome": "ZAP Quebra-Cabeça dos Bichos",
+  "place": 76002320225573,
+  "desc": "12 salas de enigmas: empurre caixas, cores e canos."
+ },
+ {
+  "slug": "tesouro",
+  "nome": "ZAP Caça ao Tesouro",
+  "place": 130426183832833,
+  "desc": "Use o detector e cave tesouros enterrados com os bichos."
+ },
+ {
+  "slug": "zoo",
+  "nome": "ZAP Zoológico Magnata",
+  "place": 95124258552366,
+  "desc": "Construa o zoológico dos bichos e receba visitantes."
+ },
+ {
+  "slug": "restaurante",
+  "nome": "ZAP Restaurante Magnata",
+  "place": 87876180688905,
+  "desc": "Abra seu restaurante e sirva os pedidos dos clientes."
  }
 ]
