@@ -378,5 +378,45 @@
   "desc": "Abra seu restaurante e sirva os pedidos dos clientes.",
   "universe": 10777795347,
   "idade": "16+"
+ },
+ {
+  "slug": "parkour",
+  "nome": "ZAP Parkour nos Telhados",
+  "place": 115611133956712,
+  "desc": "Corra, pule e escale pelos telhados da cidade dos bichos.",
+  "universe": 10777795724,
+  "idade": "16+"
+ },
+ {
+  "slug": "toboga",
+  "nome": "ZAP Tobogã Aquático",
+  "place": 88734831501169,
+  "desc": "Desça 5 tobogãs e mergulhe na piscina dos bichos.",
+  "universe": 10777796050,
+  "idade": "16+"
+ },
+ {
+  "slug": "pizzaria",
+  "nome": "ZAP Pizzaria dos Bichos",
+  "place": 103705194263007,
+  "desc": "Anote pedidos, monte pizzas e faça entregas.",
+  "universe": 10777798747,
+  "idade": "16+"
+ },
+ {
+  "slug": "torreinfinita",
+  "nome": "ZAP Torre Infinita",
+  "place": 135606517762873,
+  "desc": "Obby em torre que muda a cada 8 minutos, sem checkpoint.",
+  "universe": 10777799097,
+  "idade": "16+"
+ },
+ {
+  "slug": "kart",
+  "nome": "ZAP Kart dos Bichos",
+  "place": 79342599622755,
+  "desc": "Corra de kart em 4 pistas contra pilotos bichos.",
+  "universe": 10777799445,
+  "idade": "16+"
  }
 ]
