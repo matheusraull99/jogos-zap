@@ -418,5 +418,13 @@
   "desc": "Corra de kart em 4 pistas contra pilotos bichos.",
   "universe": 10777799445,
   "idade": "16+"
+ },
+ {
+  "slug": "fazendinha",
+  "nome": "ZAP Fazendinha Livre",
+  "place": 120236006071720,
+  "desc": "Cuide do sítio dos bichos ZAP nas quatro estações.",
+  "universe": 10777799799,
+  "idade": "16+"
  }
 ]
