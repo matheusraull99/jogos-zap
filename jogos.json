@@ -426,5 +426,45 @@
   "desc": "Cuide do sítio dos bichos ZAP nas quatro estações.",
   "universe": 10777799799,
   "idade": "16+"
+ },
+ {
+  "slug": "ovos",
+  "nome": "ZAP Caça aos Ovos",
+  "place": 87054840603177,
+  "desc": "Ache 25 ovos escondidos no jardim dos bichos a cada rodada.",
+  "universe": 10777800093,
+  "idade": "16+"
+ },
+ {
+  "slug": "colmeia",
+  "nome": "ZAP Colmeia dos Bichos",
+  "place": 106546366670497,
+  "desc": "Junte pólen, faça mel e monte seu enxame de abelhinhas.",
+  "universe": 10777800415,
+  "idade": "16+"
+ },
+ {
+  "slug": "mercado",
+  "nome": "ZAP Supermercado Magnata",
+  "place": 135851973335493,
+  "desc": "Reponha as prateleiras e atenda os clientes do seu mercado.",
+  "universe": 10777800798,
+  "idade": "16+"
+ },
+ {
+  "slug": "lavarapido",
+  "nome": "ZAP Lava-Rápido dos Bichos",
+  "place": 122174630308986,
+  "desc": "Lave os carrinhos enlameados até brilharem.",
+  "universe": 10777801126,
+  "idade": "16+"
+ },
+ {
+  "slug": "bike",
+  "nome": "ZAP Bicicleta dos Bichos",
+  "place": 76326281601465,
+  "desc": "Pedale pela cidade, pela trilha e mande manobras no bike park.",
+  "universe": 10777801479,
+  "idade": "16+"
  }
 ]
