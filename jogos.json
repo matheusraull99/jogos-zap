@@ -466,5 +466,13 @@
   "desc": "Pedale pela cidade, pela trilha e mande manobras no bike park.",
   "universe": 10777801479,
   "idade": "16+"
+ },
+ {
+  "slug": "danca",
+  "nome": "ZAP Festa da Dança",
+  "place": 102617644168060,
+  "desc": "Dance no ritmo das setas com os bichos numa pista de LED.",
+  "universe": 10777801802,
+  "idade": "16+"
  }
 ]
