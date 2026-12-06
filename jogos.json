@@ -474,5 +474,37 @@
   "desc": "Dance no ritmo das setas com os bichos numa pista de LED.",
   "universe": 10777801802,
   "idade": "16+"
+ },
+ {
+  "slug": "cresca",
+  "nome": "ZAP Cresça o Bicho",
+  "place": 73692186119252,
+  "desc": "Coma tudo pela cidade e fique gigante até engolir prédios.",
+  "universe": 10777805953,
+  "idade": "16+"
+ },
+ {
+  "slug": "batata",
+  "nome": "ZAP Batata Quente",
+  "place": 129483258815113,
+  "desc": "Passe a batata quente antes que ela estoure na sua mão!",
+  "universe": 10777806328,
+  "idade": "16+"
+ },
+ {
+  "slug": "congela",
+  "nome": "ZAP Pega-Pega Congela",
+  "place": 93327143366072,
+  "desc": "Congele os corredores ou fuja do pegador pelo parquinho.",
+  "universe": 10777806685,
+  "idade": "16+"
+ },
+ {
+  "slug": "obbycores",
+  "nome": "ZAP Obby de Cores",
+  "place": 133981027773818,
+  "desc": "Obby onde você só pisa nas plataformas da sua cor.",
+  "universe": 10777807011,
+  "idade": "16+"
  }
 ]
