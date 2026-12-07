@@ -506,5 +506,37 @@
   "desc": "Obby onde você só pisa nas plataformas da sua cor.",
   "universe": 10777807011,
   "idade": "16+"
+ },
+ {
+  "slug": "esconde",
+  "nome": "ZAP Esconde-Esconde dos Bichos",
+  "place": 113142278193906,
+  "desc": "Esconda-se pela casa dos bichos ou seja o procurador!",
+  "universe": 10777807342,
+  "idade": "16+"
+ },
+ {
+  "slug": "neve",
+  "nome": "ZAP Guerra de Bolas de Neve",
+  "place": 125677882609205,
+  "desc": "Time Azul contra time Rosa numa arena nevada.",
+  "universe": 10777807668,
+  "idade": "16+"
+ },
+ {
+  "slug": "escorregador",
+  "nome": "ZAP Escorregador Gigante",
+  "place": 72931304237368,
+  "desc": "Desça de trenó pelo escorregador gigante e voe longe!",
+  "universe": 10777808014,
+  "idade": "16+"
+ },
+ {
+  "slug": "domino",
+  "nome": "ZAP Dominó Gigante",
+  "place": 90010780625086,
+  "desc": "Monte a maior reação em cadeia de dominós dos bichos.",
+  "universe": 10777808346,
+  "idade": "16+"
  }
 ]
