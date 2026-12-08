@@ -538,5 +538,45 @@
   "desc": "Monte a maior reação em cadeia de dominós dos bichos.",
   "universe": 10777808346,
   "idade": "16+"
+ },
+ {
+  "slug": "aeroporto",
+  "nome": "ZAP Aeroporto Magnata",
+  "place": 72092122584182,
+  "desc": "Construa o aeroporto dos bichos e veja os aviões pousando.",
+  "universe": 10777808697,
+  "idade": "16+"
+ },
+ {
+  "slug": "cidadelivre",
+  "nome": "ZAP Cidade dos Bichos",
+  "place": 132138969352548,
+  "desc": "Passeie pela cidade dos bichos: escola, praia e trenzinho.",
+  "universe": 10777809018,
+  "idade": "16+"
+ },
+ {
+  "slug": "espaco",
+  "nome": "ZAP Mineração Espacial",
+  "place": 107258056664485,
+  "desc": "Pilote o foguete e colete cristais em 6 planetas.",
+  "universe": 10777809701,
+  "idade": "16+"
+ },
+ {
+  "slug": "clique",
+  "nome": "ZAP Clique dos Bichos",
+  "place": 88893653171095,
+  "desc": "Clique no bicho gigante e ganhe carinhos!",
+  "universe": 10777810067,
+  "idade": "16+"
+ },
+ {
+  "slug": "parque",
+  "nome": "ZAP Parque de Diversões Magnata",
+  "place": 138326468100018,
+  "desc": "Construa o parque de diversões dos bichos.",
+  "universe": 10777810446,
+  "idade": "16+"
  }
 ]
