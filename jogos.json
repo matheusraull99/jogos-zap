@@ -578,5 +578,45 @@
   "desc": "Construa o parque de diversões dos bichos.",
   "universe": 10777810446,
   "idade": "16+"
+ },
+ {
+  "slug": "barco",
+  "nome": "ZAP Construa um Barco",
+  "place": 93518694034537,
+  "desc": "Monte seu barco e navegue pelo rio dos bichos.",
+  "universe": 10777810758,
+  "idade": "16+"
+ },
+ {
+  "slug": "doces",
+  "nome": "ZAP Fábrica de Doces",
+  "place": 124340796859981,
+  "desc": "Produza balas, pirulitos e bolos com os bichos.",
+  "universe": 10777818139,
+  "idade": "16+"
+ },
+ {
+  "slug": "neon",
+  "nome": "ZAP Cidade Neon",
+  "place": 138799538422040,
+  "desc": "Dirija pela cidade neon e faça entregas e corridas.",
+  "universe": 10777818886,
+  "idade": "16+"
+ },
+ {
+  "slug": "golpe",
+  "nome": "ZAP O Grande Golpe",
+  "place": 106291647360860,
+  "desc": "Pegue as joias sem ser visto pelos guardas-bichos.",
+  "universe": 10777819196,
+  "idade": "16+"
+ },
+ {
+  "slug": "feiticaria",
+  "nome": "ZAP Escola de Feitiçaria",
+  "place": 79915370194030,
+  "desc": "Aprenda feitiços e purifique as Manchas Sombrias.",
+  "universe": 10777840048,
+  "idade": "16+"
  }
 ]
