@@ -618,5 +618,53 @@
   "desc": "Aprenda feitiços e purifique as Manchas Sombrias.",
   "universe": 10777840048,
   "idade": "16+"
+ },
+ {
+  "slug": "poder",
+  "nome": "ZAP Poder Máximo",
+  "place": 106561502454160,
+  "desc": "Treine sua aura e junte as 7 Estrelas Cósmicas.",
+  "universe": 10777840557,
+  "idade": "16+"
+ },
+ {
+  "slug": "grimorio",
+  "nome": "ZAP Grimórios Mágicos",
+  "place": 138600779863121,
+  "desc": "Aprenda magias de Vento, Água e Luz com os bichos.",
+  "universe": 10777841038,
+  "idade": "16+"
+ },
+ {
+  "slug": "gigantes",
+  "nome": "ZAP Caçadores de Gigantes",
+  "place": 113171434038912,
+  "desc": "Voe com o Gancho e derrube os Gigantes de Pedra.",
+  "universe": 10777841573,
+  "idade": "16+"
+ },
+ {
+  "slug": "piratas",
+  "nome": "ZAP Mar dos Piratas",
+  "place": 117871125705720,
+  "desc": "Navegue, vença piratas e ache baús no Mar dos Bichos.",
+  "universe": 10777842044,
+  "idade": "16+"
+ },
+ {
+  "slug": "ninja",
+  "nome": "ZAP Vila Ninja dos Bichos",
+  "place": 132822321890914,
+  "desc": "Corra pelas paredes e faça missões ninja.",
+  "universe": 10777842940,
+  "idade": "16+"
+ },
+ {
+  "slug": "jornada",
+  "nome": "ZAP Jornada das Terras Altas",
+  "place": 125099154697896,
+  "desc": "Leve a Pedra da Aurora até o Monte Cristal.",
+  "universe": 10777843466,
+  "idade": "16+"
  }
 ]
