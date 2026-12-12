@@ -666,5 +666,13 @@
   "desc": "Leve a Pedra da Aurora até o Monte Cristal.",
   "universe": 10777843466,
   "idade": "16+"
+ },
+ {
+  "slug": "galaxia",
+  "nome": "ZAP Pilotos da Galáxia",
+  "place": 94750379443057,
+  "desc": "Pilote sua nave entre planetas e corra nos asteroides.",
+  "universe": 10777846478,
+  "idade": "16+"
  }
 ]
