@@ -674,5 +674,37 @@
   "desc": "Pilote sua nave entre planetas e corra nos asteroides.",
   "universe": 10777846478,
   "idade": "16+"
+ },
+ {
+  "slug": "varinhas",
+  "nome": "ZAP Academia das Varinhas",
+  "place": 85148476743130,
+  "desc": "Faça poções, aprenda feitiços e voe de vassoura.",
+  "universe": 10777854725,
+  "idade": "16+"
+ },
+ {
+  "slug": "treinadores",
+  "nome": "ZAP Treinadores de Bichos",
+  "place": 120562509739771,
+  "desc": "Capture bichos, monte seu time e vença as Arenas.",
+  "universe": 10777905923,
+  "idade": "16+"
+ },
+ {
+  "slug": "pixel",
+  "nome": "ZAP Parceiros Pixel",
+  "place": 75861433624076,
+  "desc": "Choque seu Ovo Pixel e treine seu parceiro.",
+  "universe": 10777906504,
+  "idade": "16+"
+ },
+ {
+  "slug": "roubeovo",
+  "nome": "ZAP Roube o Ovo",
+  "place": 79053158550974,
+  "desc": "Quebre ovos gigantes e fuja dos guardas.",
+  "universe": 10777991169,
+  "idade": "16+"
  }
 ]
