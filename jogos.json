@@ -706,5 +706,53 @@
   "desc": "Quebre ovos gigantes e fuja dos guardas.",
   "universe": 10777991169,
   "idade": "16+"
+ },
+ {
+  "slug": "futecarro",
+  "nome": "ZAP Futebol de Carros",
+  "place": 137954644416890,
+  "desc": "Empurre a bola gigante para o gol com carros e turbo.",
+  "universe": 10777997216,
+  "idade": "16+"
+ },
+ {
+  "slug": "piscina",
+  "nome": "ZAP Piscina Silenciosa",
+  "place": 109478876439311,
+  "desc": "Atravesse as piscinas sem acordar o Bolhudo.",
+  "universe": 10777992538,
+  "idade": "16+"
+ },
+ {
+  "slug": "aranha",
+  "nome": "ZAP +1 Braço de Aranha",
+  "place": 130455782890226,
+  "desc": "Ganhe +1 braço por segundo e escale paredes gigantes.",
+  "universe": 10777990614,
+  "idade": "16+"
+ },
+ {
+  "slug": "disfarce",
+  "nome": "ZAP Disfarce de Ovo",
+  "place": 133328453702750,
+  "desc": "Vire um ovo, fique paradinho e pegue os bichos.",
+  "universe": 10777991625,
+  "idade": "16+"
+ },
+ {
+  "slug": "sumo",
+  "nome": "ZAP Sumô dos Bichos",
+  "place": 133117062395824,
+  "desc": "Coma petiscos e empurre os bichos para fora do ringue.",
+  "universe": 10777994035,
+  "idade": "16+"
+ },
+ {
+  "slug": "lanchonete",
+  "nome": "ZAP Lanchonete Misteriosa",
+  "place": 123196727856361,
+  "desc": "Frite batatas de dia e desvende o mistério à noite.",
+  "universe": 10777992051,
+  "idade": "16+"
  }
 ]
