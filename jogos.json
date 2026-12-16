@@ -754,5 +754,37 @@
   "desc": "Frite batatas de dia e desvende o mistério à noite.",
   "universe": 10777992051,
   "idade": "16+"
+ },
+ {
+  "slug": "conquista",
+  "nome": "ZAP Conquista dos Bichos",
+  "place": 98847338749517,
+  "desc": "Conquiste territórios, faça alianças e domine o mapa.",
+  "universe": 10777993022,
+  "idade": "16+"
+ },
+ {
+  "slug": "rally",
+  "nome": "ZAP Rally em Dupla",
+  "place": 115055099702999,
+  "desc": "Pilote no rally enquanto seu bicho navegador dita as curvas.",
+  "universe": 10777996586,
+  "idade": "16+"
+ },
+ {
+  "slug": "volei",
+  "nome": "ZAP Vôlei dos Bichos",
+  "place": 96473582632461,
+  "desc": "Manchete, cortada e bloqueio no vôlei de praia com os bichos.",
+  "universe": 10777996047,
+  "idade": "16+"
+ },
+ {
+  "slug": "desfile",
+  "nome": "ZAP Desfile dos Bichos",
+  "place": 130782314941353,
+  "desc": "Vista seu bicho conforme o tema e brilhe na passarela.",
+  "universe": 10777994622,
+  "idade": "16+"
  }
 ]
