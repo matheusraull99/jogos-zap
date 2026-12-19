@@ -786,5 +786,37 @@
   "desc": "Vista seu bicho conforme o tema e brilhe na passarela.",
   "universe": 10777994622,
   "idade": "16+"
+ },
+ {
+  "slug": "baloes",
+  "nome": "ZAP Festa dos Balões",
+  "place": 134630022276103,
+  "desc": "Estoure balões na festa dos bichos e ganhe confetes e chapéus.",
+  "universe": 10778043946,
+  "idade": "16+"
+ },
+ {
+  "slug": "aquario",
+  "nome": "ZAP Aquário dos Bichos",
+  "place": 90943973200277,
+  "desc": "Alimente os bichinhos, limpe o vidro e decore seu aquário.",
+  "universe": 10778045756,
+  "idade": "16+"
+ },
+ {
+  "slug": "areia",
+  "nome": "ZAP Castelo de Areia",
+  "place": 111997864845666,
+  "desc": "Construa seu castelo na praia e proteja da onda.",
+  "universe": 10778048625,
+  "idade": "16+"
+ },
+ {
+  "slug": "banho",
+  "nome": "ZAP Banho do Bicho",
+  "place": 74646923408495,
+  "desc": "Esfregue, seque e escove os bichos sujinhos.",
+  "universe": 10778047363,
+  "idade": "16+"
  }
 ]
