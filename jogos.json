@@ -818,5 +818,13 @@
   "desc": "Esfregue, seque e escove os bichos sujinhos.",
   "universe": 10778047363,
   "idade": "16+"
+ },
+ {
+  "slug": "borboletas",
+  "nome": "ZAP Jardim das Borboletas",
+  "place": 72067813770358,
+  "desc": "Pegue borboletas coloridas e complete o álbum.",
+  "universe": 10778047951,
+  "idade": "16+"
  }
 ]
