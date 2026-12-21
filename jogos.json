@@ -826,5 +826,37 @@
   "desc": "Pegue borboletas coloridas e complete o álbum.",
   "universe": 10778047951,
   "idade": "16+"
+ },
+ {
+  "slug": "trem",
+  "nome": "ZAP Trem dos Bichos",
+  "place": 102125307285967,
+  "desc": "Seja o maquinista e leve os bichos passageiros na estação certa.",
+  "universe": 10778051727,
+  "idade": "16+"
+ },
+ {
+  "slug": "pipa",
+  "nome": "ZAP Pipa nas Nuvens",
+  "place": 79953127270092,
+  "desc": "Empine sua pipa até as estrelas e o arco-íris.",
+  "universe": 10778051132,
+  "idade": "16+"
+ },
+ {
+  "slug": "bolhas",
+  "nome": "ZAP Bolhas de Sabão",
+  "place": 104378242532436,
+  "desc": "Faça bolhas gigantes e flutue até as ilhas no céu.",
+  "universe": 10778049219,
+  "idade": "16+"
+ },
+ {
+  "slug": "adivinha",
+  "nome": "ZAP Adivinha o Bicho",
+  "place": 126407065657776,
+  "desc": "Descubra qual bicho está escondido na sombra.",
+  "universe": 10778050449,
+  "idade": "16+"
  }
 ]
