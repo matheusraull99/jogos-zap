@@ -858,5 +858,13 @@
   "desc": "Descubra qual bicho está escondido na sombra.",
   "universe": 10778050449,
   "idade": "16+"
+ },
+ {
+  "slug": "confeitaria",
+  "nome": "ZAP Confeitaria dos Bichos",
+  "place": 100474362213285,
+  "desc": "Faça bolos para os bichos: asse no tempo certo e decore.",
+  "universe": 10778049800,
+  "idade": "16+"
  }
 ]
