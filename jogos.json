@@ -866,5 +866,37 @@
   "desc": "Faça bolos para os bichos: asse no tempo certo e decore.",
   "universe": 10778049800,
   "idade": "16+"
+ },
+ {
+  "slug": "circo",
+  "nome": "ZAP Circo dos Bichos",
+  "place": 113881988329296,
+  "desc": "Faça malabares, equilíbrio na bola e pulo no arco com os bichos.",
+  "universe": 10778052353,
+  "idade": "16+"
+ },
+ {
+  "slug": "boneconeve",
+  "nome": "ZAP Boneco de Neve",
+  "place": 139299182644824,
+  "desc": "Monte e decore seu boneco de neve e desça a colina de trenó.",
+  "universe": 10778053850,
+  "idade": "16+"
+ },
+ {
+  "slug": "sorveteria",
+  "nome": "ZAP Sorveteria dos Bichos",
+  "place": 113018392957100,
+  "desc": "Monte sorvetes para os bichos na praia antes que derretam.",
+  "universe": 10778054595,
+  "idade": "16+"
+ },
+ {
+  "slug": "piquenique",
+  "nome": "ZAP Piquenique dos Bichos",
+  "place": 122777064489958,
+  "desc": "Colete lanches, arrume a toalha e espante as formiguinhas.",
+  "universe": 10778055299,
+  "idade": "16+"
  }
 ]
