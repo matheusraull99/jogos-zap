@@ -898,5 +898,21 @@
   "desc": "Colete lanches, arrume a toalha e espante as formiguinhas.",
   "universe": 10778055299,
   "idade": "16+"
+ },
+ {
+  "slug": "detetive",
+  "nome": "ZAP Detetive do Bolo",
+  "place": 101481034238296,
+  "desc": "Siga as pistas e descubra qual bicho comeu o bolo.",
+  "universe": 10777993515,
+  "idade": "16+"
+ },
+ {
+  "slug": "tabuleiro",
+  "nome": "ZAP Tabuleiro dos Bichos",
+  "place": 107415573087093,
+  "desc": "Role o dado gigante e chegue primeiro ao troféu.",
+  "universe": 10778052986,
+  "idade": "16+"
  }
 ]
